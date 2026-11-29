@@ -1,9 +1,9 @@
 {
   "temperatuur": 2,
-  "gevoelstemperatuur": -2,
-  "omschrijving": "Vrijwel onbewolkt (zonnig/helder)",
-  "icoon": "https://cdn.buienradar.nl/resources/images/icons/weather/96x96/A.png",
-  "windkracht_bft": 3,
-  "winddichting": "ZO",
-  "tijdstip": "2026-11-28T14:10:00"
+  "gevoelstemperatuur": -1,
+  "omschrijving": "Zwaar bewolkt en regen",
+  "icoon": "https://cdn.buienradar.nl/resources/images/icons/weather/96x96/Q.png",
+  "windkracht_bft": 2,
+  "winddichting": "Z",
+  "tijdstip": "2026-11-29T14:20:00"
 }
