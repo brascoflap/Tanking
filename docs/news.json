@@ -3,20 +3,50 @@
     {
       "bron": "AutoWeek",
       "categorie": "Auto",
-      "titel": "De Volvo PV544 was altijd al een originele keuze - In het wild",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/de-volvo-pv544-was-altijd-al-een-originele-keuze-in-het-wild/"
+      "titel": "Omstreden Meta-bril nu ook in de auto: Mercedes heeft de primeur",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/omstreden-meta-bril-nu-ook-in-de-auto-mercedes-heeft-de-primeur/"
     },
     {
       "bron": "Autoblog",
       "categorie": "Auto en mobiliteit",
-      "titel": "Alpine legt de lat extreem hoog voor de elektrische A110",
-      "link": "https://www.autoblog.nl/nieuws/waarom-de-elektrische-alpine-a110-geen-pk-monster-wordt"
+      "titel": "GTA 6 verandert gamers massaal in Wheeler Dealers",
+      "link": "https://www.autoblog.nl/nieuws/gta-6-heeft-een-droomfunctie-voor-autoliefhebbers"
     },
     {
       "bron": "De Stentor Deventer",
       "categorie": "Regio",
-      "titel": "🎧 Het gaat in de podcast weer over GTA 6, want nu is er ophef: ‘Interviews worden hierdoor alleen maar saaier’",
-      "link": "https://www.destentor.nl/podcast/het-gaat-in-de-podcast-weer-over-gta-6-want-nu-is-er-ophef-interviews-worden-hierdoor-alleen-maar-saaier~ac4e1162/"
+      "titel": "Go Ahead Eagles tankt vertrouwen op een zorgeloze bekeravond: dit viel op",
+      "link": "https://www.destentor.nl/ga-eagles/go-ahead-eagles-tankt-vertrouwen-op-een-zorgeloze-bekeravond-dit-viel-op~a41bdbd64/"
+    },
+    {
+      "bron": "NCSC",
+      "categorie": "ICT en cybersecurity",
+      "titel": "Meerdere kwetsbaarheden in Mitel MiCollab: update nu",
+      "link": "https://www.ncsc.nl/alerts/meerdere-kwetsbaarheden-in-mitel-micollab-update-nu"
+    },
+    {
+      "bron": "Mediacourant",
+      "categorie": "Entertainment en televisie",
+      "titel": "Art Rooijakkers oogt ongelukkig in Shownieuws: ‘Heb met hem te doen’",
+      "link": "https://www.mediacourant.nl/2026/12/art-rooijakkers-oogt-ongelukkig-in-shownieuws-heb-met-hem-te-doen/"
+    },
+    {
+      "bron": "AutoWeek",
+      "categorie": "Auto",
+      "titel": "Deze Volvo 850 is níet geschikt voor de Carbage Run - Liefhebber gezocht",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/deze-volvo-850-is-niet-geschikt-voor-de-carbage-run-liefhebber-gezocht/"
+    },
+    {
+      "bron": "Autoblog",
+      "categorie": "Auto en mobiliteit",
+      "titel": "Breek: Verstappen verschijnt in januari aan de start van de 24 uur van Daytona",
+      "link": "https://www.autoblog.nl/nieuws/breek-max-verstappen-doet-mee-aan-de-24-uur-van-daytona"
+    },
+    {
+      "bron": "De Stentor Deventer",
+      "categorie": "Regio",
+      "titel": "LIVE | Go Ahead Eagles gaat na eenvoudige zege op TOP Oss de koker in",
+      "link": "https://www.destentor.nl/ga-eagles/live-go-ahead-eagles-gaat-na-eenvoudige-zege-op-top-oss-de-koker-in~ac142602/"
     },
     {
       "bron": "NCSC",
@@ -27,38 +57,8 @@
     {
       "bron": "Mediacourant",
       "categorie": "Entertainment en televisie",
-      "titel": "‘Talpa houdt Yvonne bewust thuis om haar merkwaarde te verlagen’",
-      "link": "https://www.mediacourant.nl/2026/11/talpa-houdt-yvonne-bewust-thuis-om-haar-merkwaarde-te-verlagen/"
-    },
-    {
-      "bron": "AutoWeek",
-      "categorie": "Auto",
-      "titel": "Djoko (65) reed al 500.000 km in zijn Renault Mégane Coupé: 'Ik rij ieder jaar naar Griekenland'",
-      "link": "https://www.autoweek.nl/autotests/artikel/djoko-65-reed-al-500-000-km-in-zijn-renault-megane-coupe-ik-rij-ieder-jaar-naar-griekenland/"
-    },
-    {
-      "bron": "Autoblog",
-      "categorie": "Auto en mobiliteit",
-      "titel": "Te laat voor Nederland? Volvo XC90 (2027) #test",
-      "link": "https://www.autoblog.nl/video/volvo-xc90-2027-zeven-zitplaatsen-en-tot-164-km-elektrisch-test"
-    },
-    {
-      "bron": "De Stentor Deventer",
-      "categorie": "Regio",
-      "titel": "Handige info: op deze datum zijn de verkiezingen voor de Provinciale Staten",
-      "link": "https://www.destentor.nl/deventer/datum-provinciale-staten-verkiezingen-overijssel~a6075bec/"
-    },
-    {
-      "bron": "NCSC",
-      "categorie": "ICT en cybersecurity",
-      "titel": "Meerdere kwetsbaarheden in Linux kernel: update aanbevolen",
-      "link": "https://www.ncsc.nl/alerts/meerdere-kwetsbaarheden-in-linux-kernel-update-aanbevolen"
-    },
-    {
-      "bron": "Mediacourant",
-      "categorie": "Entertainment en televisie",
-      "titel": "Ivo Niehe (80) dreigt van de buis te verdwijnen: ‘Einde van tijdperk’",
-      "link": "https://www.mediacourant.nl/2026/11/ivo-niehe-80-dreigt-van-de-buis-te-verdwijnen-einde-van-tijdperk/"
+      "titel": "Grote Ali B-film straks in bioscoop? ‘Je weet niet wat ermee gebeurt’",
+      "link": "https://www.mediacourant.nl/2026/12/grote-ali-b-film-straks-in-bioscoop-je-weet-niet-wat-ermee-gebeurt/"
     }
   ]
 }
