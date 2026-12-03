@@ -3,20 +3,50 @@
     {
       "bron": "AutoWeek",
       "categorie": "Auto",
-      "titel": "Omstreden Meta-bril nu ook in de auto: Mercedes heeft de primeur",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/omstreden-meta-bril-nu-ook-in-de-auto-mercedes-heeft-de-primeur/"
+      "titel": "Jornt rijdt deze exclusieve Saab 9-5 Hirsch Troll R: 'Ik heb altijd een nieuwe turbo bij me'",
+      "link": "https://www.autoweek.nl/autotests/artikel/jornt-rijdt-deze-exclusieve-saab-9-5-hirsch-troll-r-ik-heb-altijd-een-nieuwe-turbo-bij-me/"
     },
     {
       "bron": "Autoblog",
       "categorie": "Auto en mobiliteit",
-      "titel": "GTA 6 verandert gamers massaal in Wheeler Dealers",
-      "link": "https://www.autoblog.nl/nieuws/gta-6-heeft-een-droomfunctie-voor-autoliefhebbers"
+      "titel": "Polestar trekt officieel de stekker uit de 2",
+      "link": "https://www.autoblog.nl/nieuws/polestar-trekt-officieel-de-stekker-uit-de-2"
     },
     {
       "bron": "De Stentor Deventer",
       "categorie": "Regio",
-      "titel": "Go Ahead Eagles tankt vertrouwen op een zorgeloze bekeravond: dit viel op",
-      "link": "https://www.destentor.nl/ga-eagles/go-ahead-eagles-tankt-vertrouwen-op-een-zorgeloze-bekeravond-dit-viel-op~a41bdbd64/"
+      "titel": "Gemeente Deventer ‘dumpt’ grote berg fietsen op de Brink: ‘Zoveel zijn er in één maand gejat’",
+      "link": "https://www.destentor.nl/deventer/gemeente-deventer-dumpt-grote-berg-fietsen-op-de-brink-zoveel-zijn-er-in-een-maand-gejat~af86ce57/"
+    },
+    {
+      "bron": "NCSC",
+      "categorie": "ICT en cybersecurity",
+      "titel": "Kwetsbaarheid in Joomla: update zo snel mogelijk",
+      "link": "https://www.ncsc.nl/alerts/kwetsbaarheid-in-joomla-update-zo-snel-mogelijk"
+    },
+    {
+      "bron": "Mediacourant",
+      "categorie": "Entertainment en televisie",
+      "titel": "Herman den Blijker dreigt voet kwijt te raken door zware diabetes",
+      "link": "https://www.mediacourant.nl/2026/12/herman-den-blijker-dreigt-voet-kwijt-te-raken-door-zware-diabetes/"
+    },
+    {
+      "bron": "AutoWeek",
+      "categorie": "Auto",
+      "titel": "Met deze 'jonge' Mini kan de lente niet snel genoeg komen - Liefhebber Gezocht",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/met-deze-jonge-mini-kan-de-lente-niet-snel-genoeg-komen-liefhebber-gezocht/"
+    },
+    {
+      "bron": "Autoblog",
+      "categorie": "Auto en mobiliteit",
+      "titel": "Vrijwel niemand komt naar het grootste laadpark ter wereld",
+      "link": "https://www.autoblog.nl/nieuws/het-grootste-laadpark-ter-wereld-heeft-maar-twee-klanten-per-dag"
+    },
+    {
+      "bron": "De Stentor Deventer",
+      "categorie": "Regio",
+      "titel": "Gerdi (88) fietst al jaren met 300 verjaardagskaartjes door de buurt en had bijna haar bedankje gemist",
+      "link": "https://www.destentor.nl/deventer/gerdi-88-fietst-al-jaren-met-300-verjaardagskaartjes-door-de-buurt-en-had-bijna-haar-bedankje-gemist~a4018c3e/"
     },
     {
       "bron": "NCSC",
@@ -27,38 +57,8 @@
     {
       "bron": "Mediacourant",
       "categorie": "Entertainment en televisie",
-      "titel": "Art Rooijakkers oogt ongelukkig in Shownieuws: ‘Heb met hem te doen’",
-      "link": "https://www.mediacourant.nl/2026/12/art-rooijakkers-oogt-ongelukkig-in-shownieuws-heb-met-hem-te-doen/"
-    },
-    {
-      "bron": "AutoWeek",
-      "categorie": "Auto",
-      "titel": "Deze Volvo 850 is níet geschikt voor de Carbage Run - Liefhebber gezocht",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/deze-volvo-850-is-niet-geschikt-voor-de-carbage-run-liefhebber-gezocht/"
-    },
-    {
-      "bron": "Autoblog",
-      "categorie": "Auto en mobiliteit",
-      "titel": "Breek: Verstappen verschijnt in januari aan de start van de 24 uur van Daytona",
-      "link": "https://www.autoblog.nl/nieuws/breek-max-verstappen-doet-mee-aan-de-24-uur-van-daytona"
-    },
-    {
-      "bron": "De Stentor Deventer",
-      "categorie": "Regio",
-      "titel": "LIVE | Go Ahead Eagles gaat na eenvoudige zege op TOP Oss de koker in",
-      "link": "https://www.destentor.nl/ga-eagles/live-go-ahead-eagles-gaat-na-eenvoudige-zege-op-top-oss-de-koker-in~ac142602/"
-    },
-    {
-      "bron": "NCSC",
-      "categorie": "ICT en cybersecurity",
-      "titel": "Meerdere kwetsbaarheden in GeoServer met hoog risico: installeer de updates",
-      "link": "https://www.ncsc.nl/alerts/meerdere-kwetsbaarheden-in-geoserver-met-hoog-risico-installeer-de-updates"
-    },
-    {
-      "bron": "Mediacourant",
-      "categorie": "Entertainment en televisie",
-      "titel": "Grote Ali B-film straks in bioscoop? ‘Je weet niet wat ermee gebeurt’",
-      "link": "https://www.mediacourant.nl/2026/12/grote-ali-b-film-straks-in-bioscoop-je-weet-niet-wat-ermee-gebeurt/"
+      "titel": "Eva Jinek apetrots op mediaprijsje, collega’s lachen erom: ‘Onzin!’",
+      "link": "https://www.mediacourant.nl/2026/12/eva-jinek-apetrots-op-mediaprijsje-collegas-lachen-erom-onzin/"
     }
   ]
 }
