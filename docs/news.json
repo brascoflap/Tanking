@@ -3,20 +3,50 @@
     {
       "bron": "AutoWeek",
       "categorie": "Auto",
-      "titel": "De Dacia Striker rijdt goed, maar lijkt ook een beetje overbodig",
-      "link": "https://www.autoweek.nl/autotests/artikel/de-dacia-striker-rijdt-goed-maar-lijkt-ook-een-beetje-overbodig/"
+      "titel": "Duitse deelstaatpremier wil werkers sluitende Ford-fabriek helpen",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/duitse-deelstaatpremier-wil-werkers-sluitende-ford-fabriek-helpen/"
     },
     {
       "bron": "Autoblog",
       "categorie": "Auto en mobiliteit",
-      "titel": "Oei: Audi trekt stekker uit betaalbaarste elektrische SUV in Amerika",
-      "link": "https://www.autoblog.nl/nieuws/de-bestverkochte-audi-van-nederland-is-in-amerika-een-flop"
+      "titel": "Deze Porsche 911 is vooral leuk voor je moeder",
+      "link": "https://www.autoblog.nl/nieuws/is-deze-911-verpest-of-juist-briljant"
     },
     {
       "bron": "De Stentor Deventer",
       "categorie": "Regio",
-      "titel": "Met deze nieuwe appartementen is iets bijzonders aan de hand",
-      "link": "https://www.destentor.nl/deventer/met-deze-nieuwe-appartementen-is-iets-bijzonders-aan-de-hand~a4278a26/"
+      "titel": "Met een laag inkomen heb je in deze vier gemeenten toch een goede zorgverzekering",
+      "link": "https://www.destentor.nl/deventer/met-een-laag-inkomen-heb-je-in-deze-vier-gemeenten-toch-een-goede-zorgverzekering~a632e739a/"
+    },
+    {
+      "bron": "NCSC",
+      "categorie": "ICT en cybersecurity",
+      "titel": "Kwetsbaarheden in Zimbra Collaboration Suite, update snel",
+      "link": "https://www.ncsc.nl/alerts/kwetsbaarheden-in-zimbra-collaboration-suite-update-snel"
+    },
+    {
+      "bron": "Mediacourant",
+      "categorie": "Entertainment en televisie",
+      "titel": "Carlo Boszhard zet RTL via media voor het blok: ‘Nog geen besluit’",
+      "link": "https://www.mediacourant.nl/2026/12/carlo-boszhard-zet-rtl-via-media-voor-het-blok-nog-geen-besluit/"
+    },
+    {
+      "bron": "AutoWeek",
+      "categorie": "Auto",
+      "titel": "Deze gebruikte camper is goedkoop en biedt bed & breakfast tegen een bodemprijs",
+      "link": "https://www.autoweek.nl/autotests/artikel/deze-gebruikte-camper-is-goedkoop-en-biedt-bad-breakfast-tegen-een-bodemprijs/"
+    },
+    {
+      "bron": "Autoblog",
+      "categorie": "Auto en mobiliteit",
+      "titel": "Jeremy Clarkson gesnapt in de beste auto ter wereld",
+      "link": "https://www.autoblog.nl/nieuws/jeremy-clarkson-gespot-bij-lexus-lfa-in-londen"
+    },
+    {
+      "bron": "De Stentor Deventer",
+      "categorie": "Regio",
+      "titel": "Nieuwe domper voor De Kop in Enschede door vol stroomnet, in Holten gaat zelfs woningloting niet door",
+      "link": "https://www.destentor.nl/enschede/nieuwe-domper-voor-de-kop-in-enschede-door-vol-stroomnet-in-holten-gaat-zelfs-woningloting-niet-door~a6e85784/"
     },
     {
       "bron": "NCSC",
@@ -27,38 +57,8 @@
     {
       "bron": "Mediacourant",
       "categorie": "Entertainment en televisie",
-      "titel": "Youp van ’t Hek topfavoriet voor De Slimste Mens: ‘Beste kaarten’",
-      "link": "https://www.mediacourant.nl/2026/12/youp-van-t-hek-topfavoriet-voor-de-slimste-mens-beste-kaarten/"
-    },
-    {
-      "bron": "AutoWeek",
-      "categorie": "Auto",
-      "titel": "Van deze Citroën CX spat de liefde af - In het Wild",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/van-deze-citroen-cx-spat-de-liefde-af-in-het-wild/"
-    },
-    {
-      "bron": "Autoblog",
-      "categorie": "Auto en mobiliteit",
-      "titel": "Autoblog Podcast #S3E8: Ford in de problemen, BMW Alpina terug",
-      "link": "https://www.autoblog.nl/video/autoblog-podcast-s3e8-ford-in-de-problemen-bmw-alpina-terug"
-    },
-    {
-      "bron": "De Stentor Deventer",
-      "categorie": "Regio",
-      "titel": "Lotte (16) fietst en rent van Deventer naar Rotterdam voor zieke kinderen",
-      "link": "https://www.destentor.nl/deventer/lotte-16-fietst-en-rent-van-deventer-naar-rotterdam-voor-zieke-kinderen~a3eac9c3/"
-    },
-    {
-      "bron": "NCSC",
-      "categorie": "ICT en cybersecurity",
-      "titel": "Ga aan de slag met de migratie naar post-quantumcryptografie",
-      "link": "https://www.ncsc.nl/nieuws/ga-aan-de-slag-met-de-migratie-naar-post-quantumcryptografie"
-    },
-    {
-      "bron": "Mediacourant",
-      "categorie": "Entertainment en televisie",
-      "titel": "Welmoed Sijtsma nog onzeker over talkshow? ‘Wéér proefopname!’",
-      "link": "https://www.mediacourant.nl/2026/12/welmoed-sijtsma-nog-onzeker-over-talkshow-weer-proefopname/"
+      "titel": "Renze Klamer trekt mediakroontje Eva Jinek in twijfel: ‘Is het nep?’",
+      "link": "https://www.mediacourant.nl/2026/12/renze-klamer-trekt-mediakroontje-eva-jinek-in-twijfel-is-het-nep/"
     }
   ]
 }
