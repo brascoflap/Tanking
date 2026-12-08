@@ -3,20 +3,50 @@
     {
       "bron": "AutoWeek",
       "categorie": "Auto",
-      "titel": "Audi's door Trump aangekondigde fabriek gaat er komen",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/audis-door-trump-aangekondigde-fabriek-gaat-er-komen/"
+      "titel": "Patricia (46) kocht haar Fiat Punto nieuw: 'Je voelt aan alles dat hij de 400.000 km nadert'",
+      "link": "https://www.autoweek.nl/autotests/artikel/patricia-46-kocht-haar-fiat-punto-nieuw-je-voelt-aan-alles-dat-hij-de-400-000-km-nadert/"
     },
     {
       "bron": "Autoblog",
       "categorie": "Auto en mobiliteit",
-      "titel": "Nederlandse EV-rijders met zonnepanelen worden dubbel genaaid door nieuwe regel",
-      "link": "https://www.autoblog.nl/nieuws/nederlandse-ev-rijders-met-zonnepanelen-worden-dubbel-genaaid-door-nieuwe-regel"
+      "titel": "Niemand kocht deze M3-killer met V8",
+      "link": "https://www.autoblog.nl/video/niemand-kocht-deze-m3-killer-met-v8"
     },
     {
       "bron": "De Stentor Deventer",
       "categorie": "Regio",
-      "titel": "🎧 Over een scorende keeper en ergernis over late avondwedstrijd: ‘Dit was totale waanzin’",
-      "link": "https://www.destentor.nl/podcast/over-een-scorende-keeper-en-ergernis-over-late-avondwedstrijd-dit-was-totale-waanzin~a2215183/"
+      "titel": "Van een kladblok naar een laptop: ook het amateurvoetbal is aan de cijfers",
+      "link": "https://www.destentor.nl/amateurvoetbal/van-een-kladblok-naar-een-laptop-ook-het-amateurvoetbal-is-aan-de-cijfers~ad06dabe/"
+    },
+    {
+      "bron": "NCSC",
+      "categorie": "ICT en cybersecurity",
+      "titel": "Kwetsbaarheid in Microsoft Exchange Server Outlook on the web: voer snel mitigerende maatregelen uit",
+      "link": "https://www.ncsc.nl/alerts/kwetsbaarheid-in-microsoft-exchange-server-outlook-on-the-web-voer-snel-mitigerende"
+    },
+    {
+      "bron": "Mediacourant",
+      "categorie": "Entertainment en televisie",
+      "titel": "Patty Brard weg bij Shownieuws: kruk naar haar plaaggeest Yvonne?",
+      "link": "https://www.mediacourant.nl/2026/12/patty-brard-weg-bij-shownieuws-kruk-naar-haar-plaaggeest-yvonne/"
+    },
+    {
+      "bron": "AutoWeek",
+      "categorie": "Auto",
+      "titel": "In Duitsland rijd je voor nog geen €200 in de maand met een Audi RS5 Avant",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/in-duitsland-rijd-je-voor-nog-geen-e-200-in-de-maand-met-een-audi-rs5-avant/"
+    },
+    {
+      "bron": "Autoblog",
+      "categorie": "Auto en mobiliteit",
+      "titel": "Ferrari heeft spijt hoe ze de Luce gelanceerd hebben",
+      "link": "https://www.autoblog.nl/nieuws/ferrari-geeft-toe-verkeerde-kleur-gekozen-voor-luce"
+    },
+    {
+      "bron": "De Stentor Deventer",
+      "categorie": "Regio",
+      "titel": "B&B Vol Liefde-ster Michaël blikt terug op het jaar waarin hij zijn leven radicaal omgooide",
+      "link": "https://www.destentor.nl/deventer/benb-vol-liefde-ster-michael-blikt-terug-op-het-jaar-waarin-hij-zijn-leven-radicaal-omgooide~ac481a50/"
     },
     {
       "bron": "NCSC",
@@ -27,38 +57,8 @@
     {
       "bron": "Mediacourant",
       "categorie": "Entertainment en televisie",
-      "titel": "Paul de Leeuw-musical krijgt flinke tik van critici: ‘Niemendalletje’",
-      "link": "https://www.mediacourant.nl/2026/12/paul-de-leeuw-musical-krijgt-flinke-tik-van-critici-niemendalletje/"
-    },
-    {
-      "bron": "AutoWeek",
-      "categorie": "Auto",
-      "titel": "Lexus LBX Unicity Edition: de zesde uitvoering voor de compacte hybride Lexus",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/lexus-lbx-unicity-edition-de-zesde-uitvoering-voor-de-compacte-hybride-lexus/"
-    },
-    {
-      "bron": "Autoblog",
-      "categorie": "Auto en mobiliteit",
-      "titel": "Ferrari Amalfi vs. Nederlands herfstweer: gaat dat goed? #test",
-      "link": "https://www.autoblog.nl/nieuws/de-ferrari-roma-is-opgevolgd-dit-is-de-amalfi-met-640-pk-test"
-    },
-    {
-      "bron": "De Stentor Deventer",
-      "categorie": "Regio",
-      "titel": "Lichtkogels belanden op veld tijdens wedstrijd van Go Ahead Eagles: mogelijk afgevuurd door viertal",
-      "link": "https://www.destentor.nl/deventer/lichtkogels-belanden-op-veld-tijdens-wedstrijd-van-go-ahead-eagles-mogelijk-afgevuurd-door-viertal~a983a385/"
-    },
-    {
-      "bron": "NCSC",
-      "categorie": "ICT en cybersecurity",
-      "titel": "Kwetsbaarheden in Veeam Backup & Replication, update nu",
-      "link": "https://www.ncsc.nl/alerts/kwetsbaarheden-in-veeam-backup-replication-update-nu"
-    },
-    {
-      "bron": "Mediacourant",
-      "categorie": "Entertainment en televisie",
-      "titel": "Irene Moors vreest afbreukrisico bij tv-comeback: ‘Waarom nog?’",
-      "link": "https://www.mediacourant.nl/2026/12/irene-moors-vreest-afbreukrisico-bij-tv-comeback-waarom-nog/"
+      "titel": "John van den Heuvel haalt uit naar Mona Keijzer: ‘Echt hopeloos!’",
+      "link": "https://www.mediacourant.nl/2026/12/john-van-den-heuvel-haalt-uit-naar-mona-keijzer-echt-hopeloos/"
     }
   ]
 }
