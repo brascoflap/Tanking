@@ -1,9 +1,9 @@
 {
-  "temperatuur": 9,
-  "gevoelstemperatuur": 7,
+  "temperatuur": 7,
+  "gevoelstemperatuur": 4,
   "omschrijving": "Zwaar bewolkt",
   "icoon": "https://cdn.buienradar.nl/resources/images/icons/weather/96x96/CC.png",
   "windkracht_bft": 3,
-  "winddichting": "WNW",
-  "tijdstip": "2026-12-09T19:00:00"
+  "winddichting": "NNW",
+  "tijdstip": "2026-12-10T20:40:00"
 }
