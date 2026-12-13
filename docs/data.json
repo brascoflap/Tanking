@@ -12,9 +12,9 @@
       "plaats": "Diepenveen",
       "bron": "live",
       "bron_detail": "tinq",
-      "bron_gecontroleerd_op": "2026-12-12T09:06:54Z",
+      "bron_gecontroleerd_op": "2026-12-13T09:06:53Z",
       "bron_url": "https://www.tinq.nl/tankstations/twello-rijksstraatweg",
-      "besparing_liter": 0.18
+      "besparing_liter": 0.16
     },
     {
       "naam": "TinQ",
@@ -23,9 +23,9 @@
       "plaats": "Diepenveen",
       "bron": "live",
       "bron_detail": "tinq",
-      "bron_gecontroleerd_op": "2026-12-12T09:12:23Z",
+      "bron_gecontroleerd_op": "2026-12-13T09:12:22Z",
       "bron_url": "https://www.tinq.nl/tankstations/wijhe-industrieweg",
-      "besparing_liter": 0.14
+      "besparing_liter": 0.12
     },
     {
       "naam": "TinQ",
@@ -34,20 +34,20 @@
       "plaats": "Diepenveen",
       "bron": "live",
       "bron_detail": "tinq",
-      "bron_gecontroleerd_op": "2026-12-12T19:38:53Z",
+      "bron_gecontroleerd_op": "2026-12-13T08:38:52Z",
       "bron_url": "https://www.tinq.nl/tankstations/deventer-diepenveenseweg",
-      "besparing_liter": 0.13
+      "besparing_liter": 0.11
     },
     {
-      "naam": "TinQ",
-      "adres": "Lochemseweg 4, 7214RH Epse",
+      "naam": "Tango Deventer",
+      "adres": "Siemelinksweg 25, 7421ZZ Deventer",
       "prijs": 2.019,
       "plaats": "Diepenveen",
       "bron": "live",
-      "bron_detail": "tinq",
-      "bron_gecontroleerd_op": "2026-12-12T09:30:34Z",
-      "bron_url": "https://www.tinq.nl/tankstations/epse-lochemseweg",
-      "besparing_liter": 0.13
+      "bron_detail": "tango",
+      "bron_gecontroleerd_op": "2026-12-13T14:31:03Z",
+      "bron_url": "https://www.tango.nl/stations/tango-deventer-siemelinksweg",
+      "besparing_liter": 0.11
     },
     {
       "naam": "Tango Holten",
@@ -56,9 +56,9 @@
       "plaats": "Bathmen",
       "bron": "live",
       "bron_detail": "tango",
-      "bron_gecontroleerd_op": "2026-12-12T14:48:49Z",
+      "bron_gecontroleerd_op": "2026-12-13T14:48:51Z",
       "bron_url": "https://www.tango.nl/stations/tango-holten",
-      "besparing_liter": 0.13
+      "besparing_liter": 0.11
     },
     {
       "naam": "Tango Deventer",
@@ -67,40 +67,40 @@
       "plaats": "Diepenveen",
       "bron": "live",
       "bron_detail": "tango",
-      "bron_gecontroleerd_op": "2026-12-12T14:38:29Z",
+      "bron_gecontroleerd_op": "2026-12-13T14:38:31Z",
       "bron_url": "https://www.tango.nl/stations/tango-deventer-piet-van-donkplein",
-      "besparing_liter": 0.12
+      "besparing_liter": 0.1
     },
     {
-      "naam": "Tango Deventer",
-      "adres": "Siemelinksweg 25, 7421ZZ Deventer",
+      "naam": "TinQ",
+      "adres": "Lochemseweg 4, 7214RH Epse",
       "prijs": 2.039,
       "plaats": "Diepenveen",
       "bron": "live",
-      "bron_detail": "tango",
-      "bron_gecontroleerd_op": "2026-12-12T14:31:02Z",
-      "bron_url": "https://www.tango.nl/stations/tango-deventer-siemelinksweg",
-      "besparing_liter": 0.11
+      "bron_detail": "tinq",
+      "bron_gecontroleerd_op": "2026-12-13T09:30:33Z",
+      "bron_url": "https://www.tinq.nl/tankstations/epse-lochemseweg",
+      "besparing_liter": 0.09
     },
     {
       "naam": "Tango Voorst",
       "adres": "Rijksstraatweg 147, 7383AN Voorst",
-      "prijs": 2.059,
+      "prijs": 2.039,
       "plaats": "Deventer",
       "bron": "live",
       "bron_detail": "tango",
-      "bron_gecontroleerd_op": "2026-12-12T14:53:19Z",
+      "bron_gecontroleerd_op": "2026-12-13T14:53:20Z",
       "bron_url": "https://www.tango.nl/stations/tango-voorst",
       "besparing_liter": 0.09
     },
     {
       "naam": "Tango Wilp",
       "adres": "Rijksweg A1 De Paal 931, 7384DZ Wilp",
-      "prijs": 2.149,
+      "prijs": 2.129,
       "plaats": "Diepenveen",
       "bron": "live",
       "bron_detail": "tango",
-      "bron_gecontroleerd_op": "2026-12-12T14:46:50Z",
+      "bron_gecontroleerd_op": "2026-12-13T14:46:50Z",
       "bron_url": "https://www.tango.nl/stations/tango-wilp",
       "besparing_liter": 0.0
     }
@@ -218,9 +218,9 @@
       "plaats": "Diepenveen",
       "bron": "live",
       "bron_detail": "tinq",
-      "bron_gecontroleerd_op": "2026-12-12T09:06:54Z",
+      "bron_gecontroleerd_op": "2026-12-13T09:06:53Z",
       "bron_url": "https://www.tinq.nl/tankstations/twello-rijksstraatweg",
-      "besparing_liter": 0.152
+      "besparing_liter": 0.162
     },
     {
       "naam": "TinQ",
@@ -229,9 +229,9 @@
       "plaats": "Diepenveen",
       "bron": "live",
       "bron_detail": "tinq",
-      "bron_gecontroleerd_op": "2026-12-12T09:12:23Z",
+      "bron_gecontroleerd_op": "2026-12-13T09:12:22Z",
       "bron_url": "https://www.tinq.nl/tankstations/wijhe-industrieweg",
-      "besparing_liter": 0.08
+      "besparing_liter": 0.09
     },
     {
       "naam": "TinQ",
@@ -240,18 +240,18 @@
       "plaats": "Diepenveen",
       "bron": "live",
       "bron_detail": "tinq",
-      "bron_gecontroleerd_op": "2026-12-12T19:38:53Z",
+      "bron_gecontroleerd_op": "2026-12-13T08:38:52Z",
       "bron_url": "https://www.tinq.nl/tankstations/deventer-diepenveenseweg",
-      "besparing_liter": 0.02
+      "besparing_liter": 0.03
     },
     {
       "naam": "TinQ",
       "adres": "Lochemseweg 4, 7214RH Epse",
-      "prijs": 2.039,
+      "prijs": 2.049,
       "plaats": "Diepenveen",
       "bron": "live",
       "bron_detail": "tinq",
-      "bron_gecontroleerd_op": "2026-12-12T09:30:34Z",
+      "bron_gecontroleerd_op": "2026-12-13T09:30:33Z",
       "bron_url": "https://www.tinq.nl/tankstations/epse-lochemseweg",
       "besparing_liter": 0.0
     }
@@ -260,11 +260,11 @@
     {
       "naam": "Tango Voorst",
       "adres": "Rijksstraatweg 147, 7383AN Voorst",
-      "prijs": 2.269,
+      "prijs": 2.249,
       "plaats": "Deventer",
       "bron": "live",
       "bron_detail": "tango",
-      "bron_gecontroleerd_op": "2026-12-12T14:53:19Z",
+      "bron_gecontroleerd_op": "2026-12-13T14:53:20Z",
       "bron_url": "https://www.tango.nl/stations/tango-voorst",
       "besparing_liter": 0.13
     },
@@ -275,18 +275,18 @@
       "plaats": "Diepenveen",
       "bron": "live",
       "bron_detail": "tango",
-      "bron_gecontroleerd_op": "2026-12-12T14:38:29Z",
+      "bron_gecontroleerd_op": "2026-12-13T14:38:31Z",
       "bron_url": "https://www.tango.nl/stations/tango-deventer-piet-van-donkplein",
-      "besparing_liter": 0.1
+      "besparing_liter": 0.08
     },
     {
       "naam": "Tango Deventer",
       "adres": "Siemelinksweg 25, 7421ZZ Deventer",
-      "prijs": 2.319,
+      "prijs": 2.299,
       "plaats": "Diepenveen",
       "bron": "live",
       "bron_detail": "tango",
-      "bron_gecontroleerd_op": "2026-12-12T14:31:02Z",
+      "bron_gecontroleerd_op": "2026-12-13T14:31:03Z",
       "bron_url": "https://www.tango.nl/stations/tango-deventer-siemelinksweg",
       "besparing_liter": 0.08
     },
@@ -297,23 +297,23 @@
       "plaats": "Diepenveen",
       "bron": "live",
       "bron_detail": "tinq",
-      "bron_gecontroleerd_op": "2026-12-12T19:38:53Z",
+      "bron_gecontroleerd_op": "2026-12-13T08:38:52Z",
       "bron_url": "https://www.tinq.nl/tankstations/deventer-diepenveenseweg",
-      "besparing_liter": 0.05
+      "besparing_liter": 0.03
     },
     {
       "naam": "Tango Wilp",
       "adres": "Rijksweg A1 De Paal 931, 7384DZ Wilp",
-      "prijs": 2.399,
+      "prijs": 2.379,
       "plaats": "Diepenveen",
       "bron": "live",
       "bron_detail": "tango",
-      "bron_gecontroleerd_op": "2026-12-12T14:46:50Z",
+      "bron_gecontroleerd_op": "2026-12-13T14:46:50Z",
       "bron_url": "https://www.tango.nl/stations/tango-wilp",
       "besparing_liter": 0.0
     }
   ],
-  "bijgewerkt": "2026-12-12T19:54:37.874111+00:00",
+  "bijgewerkt": "2026-12-13T19:19:30.911684+00:00",
   "_meta": {
     "merk": "FHJ Brasser · Brasco Holding",
     "bron": "https://www.oliehandel.nl/tankstations",
@@ -324,7 +324,7 @@
         "regios_met_data": 5,
         "regios_totaal": 5,
         "bron": "https://www.oliehandel.nl/tankstations",
-        "gecontroleerd_op": "2026-12-12T19:54:37.874111+00:00"
+        "gecontroleerd_op": "2026-12-13T19:19:30.911684+00:00"
       },
       "DIESEL": {
         "status": "live",
@@ -332,7 +332,7 @@
         "regios_met_data": 5,
         "regios_totaal": 5,
         "bron": "https://www.oliehandel.nl/tankstations",
-        "gecontroleerd_op": "2026-12-12T19:54:37.874111+00:00"
+        "gecontroleerd_op": "2026-12-13T19:19:30.911684+00:00"
       },
       "SUPER98": {
         "status": "live",
@@ -340,7 +340,7 @@
         "regios_met_data": 5,
         "regios_totaal": 5,
         "bron": "https://www.oliehandel.nl/tankstations",
-        "gecontroleerd_op": "2026-12-12T19:54:37.874111+00:00"
+        "gecontroleerd_op": "2026-12-13T19:19:30.911684+00:00"
       }
     }
   }
