@@ -1,9 +1,9 @@
 {
-  "temperatuur": 7,
-  "gevoelstemperatuur": 6,
-  "omschrijving": "Vrijwel onbewolkt (zonnig/helder)",
-  "icoon": "https://cdn.buienradar.nl/resources/images/icons/weather/96x96/A.png",
+  "temperatuur": 6,
+  "gevoelstemperatuur": 5,
+  "omschrijving": "Zwaar bewolkt",
+  "icoon": "https://cdn.buienradar.nl/resources/images/icons/weather/96x96/C.png",
   "windkracht_bft": 2,
-  "winddichting": "OZO",
-  "tijdstip": "2026-12-20T11:00:00"
+  "winddichting": "ZZO",
+  "tijdstip": "2026-12-21T13:00:00"
 }
