@@ -3,50 +3,20 @@
     {
       "bron": "AutoWeek",
       "categorie": "Auto",
-      "titel": "Deze leuke klassiekers worden nog nét wegenbelastingvrij",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/deze-leuke-klassiekers-worden-nog-net-wegenbelastingvrij/"
+      "titel": "A7 richting Afsluitdijk dicht wegens betonschade aan brug",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/a7-richting-afsluitdijk-dicht-wegens-betonschade-aan-brug/"
     },
     {
       "bron": "Autoblog",
       "categorie": "Auto en mobiliteit",
-      "titel": "Koenigsegg haalt een legendarische naam uit de mottenballen",
-      "link": "https://www.autoblog.nl/nieuws/koenigsegg-ragnarok-is-eindelijk-hier-maar-er-is-iets-opvallends"
+      "titel": "Onderzoek bevestigt: Max Verstappen is de beste F1-coureur ooit!",
+      "link": "https://www.autoblog.nl/nieuws/onderzoek-bevestigt-max-verstappen-is-de-beste-f1-coureur-ooit"
     },
     {
       "bron": "De Stentor Deventer",
       "categorie": "Regio",
-      "titel": "Na verwoestende brand in hun restaurant is de lach terug bij Jan en Tamara: ‘Verzeker je alsjeblieft goed’",
-      "link": "https://www.destentor.nl/deventer/na-verwoestende-brand-in-hun-restaurant-is-de-lach-terug-bij-jan-en-tamara-verzeker-je-alsjeblieft-goed~aeb8dbf0/"
-    },
-    {
-      "bron": "NCSC",
-      "categorie": "ICT en cybersecurity",
-      "titel": "Kwetsbaarheden in Mitel MiCollab met actief misbruik",
-      "link": "https://www.ncsc.nl/alerts/kwetsbaarheden-in-mitel-micollab-met-actief-misbruik"
-    },
-    {
-      "bron": "Mediacourant",
-      "categorie": "Entertainment en televisie",
-      "titel": "Evert Santegoeds beleeft kerst in mineur: ‘Mijn man loopt nog niet’",
-      "link": "https://www.mediacourant.nl/2026/12/evert-santegoeds-beleeft-kerst-in-mineur-mijn-man-loopt-nog-niet/"
-    },
-    {
-      "bron": "AutoWeek",
-      "categorie": "Auto",
-      "titel": "Onder deze Audi gaat een belangrijke brandstof-Porsche schuil",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/onder-deze-audi-gaat-een-belangrijke-brandstof-porsche-schuil/"
-    },
-    {
-      "bron": "Autoblog",
-      "categorie": "Auto en mobiliteit",
-      "titel": "Oplossing wooncrisis: ga wonen in je Tesla",
-      "link": "https://www.autoblog.nl/nieuws/nico-woont-al-ruim-twee-jaar-in-zijn-tesla-model-x"
-    },
-    {
-      "bron": "De Stentor Deventer",
-      "categorie": "Regio",
-      "titel": "Stem nu: wie is de man van de wedstrijd bij Go Ahead Eagles?",
-      "link": "https://www.destentor.nl/ga-eagles/stem-nu-wie-is-de-man-van-de-wedstrijd-bij-go-ahead-eagles~a933bb94/"
+      "titel": "De kortste dag van het jaar wordt in Deventer gevierd met bijzondere traditie: ‘Ik hoor ze al aankomen’",
+      "link": "https://www.destentor.nl/deventer/de-kortste-dag-van-het-jaar-wordt-in-deventer-gevierd-met-bijzondere-traditie-ik-hoor-ze-al-aankomen~a3623f5c/"
     },
     {
       "bron": "NCSC",
@@ -57,8 +27,38 @@
     {
       "bron": "Mediacourant",
       "categorie": "Entertainment en televisie",
-      "titel": "Parool onthult WhatsApp-profielfoto van André van Duin: ‘Dood’",
-      "link": "https://www.mediacourant.nl/2026/12/parool-onthult-whatsapp-profielfoto-van-andre-van-duin-dood/"
+      "titel": "‘NOS-ster Marleen de Rooy moet vaker spannende leren pakjes aan’",
+      "link": "https://www.mediacourant.nl/2026/12/nos-ster-marleen-de-rooy-moet-vaker-spannende-leren-pakjes-aan/"
+    },
+    {
+      "bron": "AutoWeek",
+      "categorie": "Auto",
+      "titel": "Elektrische Porsche 718 Boxster wordt bijna onthuld",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/elektrische-porsche-718-boxster-wordt-bijna-onthuld/"
+    },
+    {
+      "bron": "Autoblog",
+      "categorie": "Auto en mobiliteit",
+      "titel": "Solid-state accu van Toyota is nu echt bijna klaar!",
+      "link": "https://www.autoblog.nl/nieuws/solid-state-accu-van-toyota-is-nu-echt-bijna-klaar"
+    },
+    {
+      "bron": "De Stentor Deventer",
+      "categorie": "Regio",
+      "titel": "Zo ziet het programma van Go Ahead Eagles eruit na de winterstop",
+      "link": "https://www.destentor.nl/ga-eagles/zo-ziet-het-programma-van-go-ahead-eagles-eruit-na-de-winterstop~a2fc4d9c/"
+    },
+    {
+      "bron": "NCSC",
+      "categorie": "ICT en cybersecurity",
+      "titel": "Kwetsbaarheden in Mitel MiCollab met actief misbruik",
+      "link": "https://www.ncsc.nl/alerts/kwetsbaarheden-in-mitel-micollab-met-actief-misbruik"
+    },
+    {
+      "bron": "Mediacourant",
+      "categorie": "Entertainment en televisie",
+      "titel": "Hélène Hendriks nog steeds staand op tv: hoe lang duurt herstel?",
+      "link": "https://www.mediacourant.nl/2026/12/helene-hendriks-nog-steeds-staand-op-tv-hoe-lang-duurt-herstel/"
     }
   ]
 }
