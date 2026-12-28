@@ -1,9 +1,9 @@
 {
-  "temperatuur": 7,
-  "gevoelstemperatuur": 4,
+  "temperatuur": 10,
+  "gevoelstemperatuur": 8,
   "omschrijving": "Vrijwel onbewolkt (zonnig/helder)",
   "icoon": "https://cdn.buienradar.nl/resources/images/icons/weather/96x96/A.png",
-  "windkracht_bft": 3,
-  "winddichting": "ZW",
-  "tijdstip": "2026-12-27T12:00:00"
+  "windkracht_bft": 4,
+  "winddichting": "WNW",
+  "tijdstip": "2026-12-28T14:20:00"
 }
