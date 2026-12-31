@@ -3,20 +3,50 @@
     {
       "bron": "AutoWeek",
       "categorie": "Auto",
-      "titel": "Lamborghini na ruim twintig jaar uit garage: eigenaar maakte einde niet mee",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/lamborghini-na-ruim-twintig-jaar-uit-garage-eigenaar-maakte-einde-niet-mee/"
+      "titel": "Zuinig rijden? Met deze auto's deden we dat dit jaar het best!",
+      "link": "https://www.autoweek.nl/autotests/artikel/zuinig-rijden-met-deze-autos-deden-we-dat-dit-jaar-het-best/"
     },
     {
       "bron": "Autoblog",
       "categorie": "Auto en mobiliteit",
-      "titel": "Dit is de beste F1-coureur van 2026 volgens de grootste experts",
-      "link": "https://www.autoblog.nl/nieuws/dit-is-de-beste-f1-coureur-van-2026-volgens-de-grootste-experts"
+      "titel": "Max Verstappen breekt nu al records in Daytona",
+      "link": "https://www.autoblog.nl/nieuws/verstappen-jaagt-daytona-tickets-recordhoogte-in-voor-zijn-debuut"
     },
     {
       "bron": "De Stentor Deventer",
       "categorie": "Regio",
-      "titel": "Inwoners van Deventer nog in onzekerheid na cyberincident: ‘Druk bezig, nog niet 100 procent rond’",
-      "link": "https://www.destentor.nl/deventer/inwoners-van-deventer-nog-in-onzekerheid-na-cyberincident-druk-bezig-nog-niet-100-procent-rond~ac4a9de6/"
+      "titel": "Heb jij gewonnen in de kerstquiz 2026 van de Stentor? Check het hier!",
+      "link": "https://www.destentor.nl/zwolle/heb-jij-gewonnen-in-de-kerstquiz-2026-van-de-stentor-check-het-hier~a72b5009/"
+    },
+    {
+      "bron": "NCSC",
+      "categorie": "ICT en cybersecurity",
+      "titel": "Cyberdreiging voor Nederlandse financiële sector",
+      "link": "https://www.ncsc.nl/nieuws/cyberdreiging-voor-nederlandse-financiele-sector"
+    },
+    {
+      "bron": "Mediacourant",
+      "categorie": "Entertainment en televisie",
+      "titel": "Victor Vlam wil Claudia de Breij niet aan tafel bij De Oranjewinter",
+      "link": "https://www.mediacourant.nl/2026/12/victor-vlam-wil-claudia-de-breij-niet-aan-tafel-bij-de-oranjewinter/"
+    },
+    {
+      "bron": "AutoWeek",
+      "categorie": "Auto",
+      "titel": "Ford 'Fiesta' wordt neefje van hete Alpine A290: dit zijn Fords vijf reddingsboeien",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/ford-fiesta-wordt-neefje-van-hete-alpine-a290-dit-zijn-fords-vijf-reddingsboeien/"
+    },
+    {
+      "bron": "Autoblog",
+      "categorie": "Auto en mobiliteit",
+      "titel": "Influencer voert crashtest uit met Chinese EV’s, wordt zwaar gestraft",
+      "link": "https://www.autoblog.nl/nieuws/influencer-moet-de-bak-in-vanwege-crashtest-met-chinese-ev-s"
+    },
+    {
+      "bron": "De Stentor Deventer",
+      "categorie": "Regio",
+      "titel": "‘Het gaat nu goed, ik heb zelfs een dierenposter’ zegt de man die eerder een boa nog ‘kankerhoer’ noemde",
+      "link": "https://www.destentor.nl/deventer/het-gaat-nu-goed-ik-heb-zelfs-een-dierenposter-zegt-de-man-die-eerder-een-boa-nog-kankerhoer-noemde~a0d6aa7d/"
     },
     {
       "bron": "NCSC",
@@ -27,38 +57,8 @@
     {
       "bron": "Mediacourant",
       "categorie": "Entertainment en televisie",
-      "titel": "Nienke Plas haalt keihard uit naar juicechannels: ‘Eencellige mensen’",
-      "link": "https://www.mediacourant.nl/2026/12/nienke-plas-haalt-keihard-uit-naar-juicechannels-eencellige-mensen/"
-    },
-    {
-      "bron": "AutoWeek",
-      "categorie": "Auto",
-      "titel": "Dacia Striker: meer keuze, vooral bij goedkoopste aandrijflijn",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/dacia-striker-meer-keuze-vooral-bij-goedkoopste-aandrijflijn/"
-    },
-    {
-      "bron": "Autoblog",
-      "categorie": "Auto en mobiliteit",
-      "titel": "LOL: de stilste auto ter wereld is GEEN elektrische auto!",
-      "link": "https://www.autoblog.nl/nieuws/de-stilste-auto-ter-wereld-is-volgens-onderzoekers-geen-elektrische-auto"
-    },
-    {
-      "bron": "De Stentor Deventer",
-      "categorie": "Regio",
-      "titel": "Dakloosheid kan iedereen overkomen, weet Sabine (71): eerst raakte haar ene zoon zijn huis kwijt, toen de andere",
-      "link": "https://www.destentor.nl/zutphen/dakloosheid-kan-iedereen-overkomen-weet-sabine-71-eerst-raakte-haar-ene-zoon-zijn-huis-kwijt-toen-de-andere~a6a7d618/"
-    },
-    {
-      "bron": "NCSC",
-      "categorie": "ICT en cybersecurity",
-      "titel": "Kwetsbaarheden in HaloPSA software voor IT-dienstverleners: update nu",
-      "link": "https://www.ncsc.nl/alerts/kwetsbaarheden-in-halopsa-software-voor-it-dienstverleners-update-nu"
-    },
-    {
-      "bron": "Mediacourant",
-      "categorie": "Entertainment en televisie",
-      "titel": "Chantal Janzen zwijgt over PVV en FvD: moet dat van RTL 4-top?",
-      "link": "https://www.mediacourant.nl/2026/12/chantal-janzen-zwijgt-over-pvv-en-fvd-moet-dat-van-rtl-4-top/"
+      "titel": "Pierre van Hooijdonk boos na vraag over Angela de Jong: ‘Framing!’",
+      "link": "https://www.mediacourant.nl/2026/12/pierre-van-hooijdonk-boos-na-vraag-over-angela-de-jong-framing/"
     }
   ]
 }
